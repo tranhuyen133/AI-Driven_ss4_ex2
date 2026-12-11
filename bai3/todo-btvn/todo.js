@@ -1,5 +1,4 @@
 // App Todo dòng lệnh theo HOP_DONG.md: add, list, done, undone.
-// Bản dựng lại cố định của Lần 0 (người soạn viết, qua 8/8 test lần 0), dùng khi không còn repo buổi 2.
 const fs = require('node:fs');
 const path = require('node:path');
 
